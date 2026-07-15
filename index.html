@@ -1,0 +1,86 @@
+<!doctype html>
+<!--
+  Лендинг «Мой Режим PRO» для модерации платёжного сервиса и как публичный
+  адрес оферты/политики. РАЗМЕСТИТЕ по постоянному URL и укажите его в кабинете
+  провайдера и в src/sellerInfo.ts (siteUrl).
+  ЗАМЕНИТЕ плейсхолдеры: ФИО, ИНН, e-mail (те же, что в src/sellerInfo.ts),
+  и вставьте ссылку на политику конфиденциальности.
+-->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мой Режим PRO — подписка</title>
+<style>
+  :root{--bg:#faf6f0;--card:#fff;--ink:#2b2b2b;--dim:#6b6355;--line:#e7e0d6;--pro:#6b52e0;--accent:#ef7a5e}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  .wrap{max-width:760px;margin:0 auto;padding:40px 20px 80px}
+  h1{font-size:30px;font-weight:800;margin:0 0 8px}
+  h2{font-size:20px;font-weight:800;margin:36px 0 10px}
+  p{margin:8px 0;max-width:64ch}
+  .dim{color:var(--dim)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:14px 0}
+  .plans{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}
+  .plan{flex:1;min-width:180px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+  .plan.best{border-color:var(--pro);border-width:1.5px}
+  .plan .t{font-weight:800;font-size:16px}
+  .plan .pr{font-size:22px;font-weight:800;margin-top:6px}
+  .plan .n{color:var(--dim);font-size:13px;margin-top:2px}
+  .badge{display:inline-block;background:var(--pro);color:#fff;border-radius:7px;padding:1px 8px;font-size:11px;font-weight:800;margin-left:6px}
+  ul{padding-left:20px} li{margin:5px 0}
+  a{color:var(--pro);font-weight:600}
+  .foot{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
+  code{background:#efe9df;padding:1px 6px;border-radius:5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Мой Режим PRO</h1>
+  <p class="dim">Приложение для ухода за малышом: сон, кормления, здоровье, прогулки. PRO открывает подсказки и прогнозы поверх ваших записей.</p>
+
+  <h2>Тарифы</h2>
+  <div class="plans">
+    <div class="plan best"><div class="t">Год <span class="badge">выгодно</span></div><div class="pr">990 ₽</div><div class="n">≈ 83 ₽/мес · автопродление</div></div>
+    <div class="plan"><div class="t">Месяц</div><div class="pr">149 ₽</div><div class="n">в месяц · автопродление</div></div>
+    <div class="plan"><div class="t">Навсегда</div><div class="pr">1 490 ₽</div><div class="n">разовый платёж</div></div>
+  </div>
+  <p class="dim">Оплата банковской картой или через СБП. По каждому платежу на e-mail направляется чек (налог на профессиональный доход).</p>
+
+  <h2>Что входит в PRO</h2>
+  <ul>
+    <li>SOS «Почему плачет?» и помощник при температуре</li>
+    <li>Умные напоминания по прогнозу и итоги недели</li>
+    <li>Сон: окно сна, план вечера, разбор и нормы</li>
+    <li>Кормление, подгузники, прикорм: прогнозы и нормы</li>
+    <li>Погода «что надеть», рост по ВОЗ, экспорт для врача</li>
+    <li>Несколько детей в одном приложении</li>
+  </ul>
+
+  <h2>Условия подписки</h2>
+  <div class="card">
+    <p><b>Автопродление.</b> Для тарифов «месяц» и «год» оплата регулярная: по окончании периода происходит автоматическое списание для продления, пока подписка не отменена. «Навсегда» — разовый платёж без автосписаний.</p>
+    <p><b>Отмена.</b> Отменить автопродление и отвязать карту можно в любой момент в приложении (раздел «Управление подпиской»). После отмены списаний больше не будет; доступ сохраняется до конца оплаченного периода.</p>
+    <p><b>Возврат.</b> По обращению на e-mail поддержки — за неиспользованный период в соответствии с законодательством РФ (ст. 32 Закона «О защите прав потребителей»).</p>
+    <p><b>Оплата и безопасность.</b> Данные карты вводятся на защищённой странице платёжного сервиса; продавцу они не передаются.</p>
+  </div>
+
+  <h2>Документы</h2>
+  <ul>
+    <li><a href="#offer">Публичная оферта</a></li>
+    <li><a href="privacy.html">Политика конфиденциальности</a></li>
+  </ul>
+
+  <h2 id="offer">Публичная оферта</h2>
+  <div class="card dim">
+    <p>Настоящая оферта — предложение <b>Литвинов Вадим Владимирович</b> (самозанятый, плательщик НПД, ИНН <b>262607548469</b>) заключить договор о предоставлении доступа к платным функциям приложения «Мой Режим» (PRO). Акцептом является оплата подписки.</p>
+    <p><b>Предмет.</b> Доступ к расширенным функциям PRO с момента подтверждения оплаты. <b>Стоимость</b> — по тарифам выше. <b>Оплата</b> — картой/СБП, чек НПД на e-mail. <b>Автопродление и отмена</b> — как указано в разделе «Условия подписки». <b>Возврат</b> — по обращению на e-mail поддержки. <b>Персональные данные</b> — согласно Политике конфиденциальности.</p>
+  </div>
+
+  <div class="foot">
+    <p>Продавец: <b>Литвинов Вадим Владимирович</b> · Самозанятый (плательщик НПД) · ИНН <b>262607548469</b><br>
+    Поддержка: <a href="mailto:balalaika31231@gmail.com">balalaika31231@gmail.com</a></p>
+  </div>
+</div>
+</body>
+</html>
